@@ -1,0 +1,40 @@
+# Env
+.env
+
+# Audio
+speech.wav
+speech.mp3
+input.wav
+
+# Models (large)
+yolov8*.pt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Python
+__pycache__/
+*.pyc
+
+# Models (BIG FILES)
+*.pt
+
+# Mac
+.DS_Store
+
+# Env
+.env
+
+# Videos/Images
+*.mp4
+*.mov
+*.avi
